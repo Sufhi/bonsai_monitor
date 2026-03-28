@@ -1,0 +1,12 @@
+# 設定・機密情報ファイル（絶対にアップロードしない）
+config.json
+
+# 一時フォルダやログファイル
+images/
+temp/
+logs/
+.DS_Store
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
